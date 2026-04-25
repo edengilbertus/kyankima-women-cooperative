@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse 23 products from Kyankima Women's Cooperative - fresh agricultural produce and handcrafted items from Mukono District.">
+    <title>Our Products | Kyankima Women's Cooperative</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header"><div class="container header-wrap">
+        <a href="index.html" class="logo"><i class="fa-solid fa-leaf"></i> Kyankima <span class="logo-highlight">Women</span></a>
+        <nav class="main-nav" id="main-nav" aria-label="Main Navigation"><ul class="nav-list">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About Us</a></li>
+            <li><a href="products.html" class="nav-link active">Our Products</a></li>
+            <li><a href="health.html" class="nav-link">Health Tips</a></li>
+            <li><a href="faqs.html" class="nav-link">FAQs</a></li>
+            <li><a href="contact.html" class="nav-link nav-cta">Contact Us</a></li>
+        </ul></nav>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div></header>
+
+    <section class="page-header">
+        <div class="container">
+            <p class="breadcrumb"><a href="index.html">Home</a> / Our Products</p>
+            <h1>Our Products</h1>
+            <p>23 quality products from 47 women in Mukono District</p>
+        </div>
+    </section>
+
+    <!-- Products Section [C04, C05, C06] -->
+    <section class="section">
+        <div class="container">
+            <!-- Filter Tabs [C06] -->
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">All Products (23)</button>
+                <button class="filter-btn" data-filter="agriculture"><i class="fa-solid fa-seedling"></i> Agriculture (13)</button>
+                <button class="filter-btn" data-filter="handcraft"><i class="fa-solid fa-palette"></i> Handcrafts (10)</button>
+            </div>
+
+            <div class="product-grid" id="product-list">
+                <!-- Agriculture Products (13) -->
+                <div class="product-card" data-category="agriculture"><div class="product-thumb" style="background:linear-gradient(135deg,#4a7c59,#6dad78)"><i class="fa-solid fa-wheat-awn"></i><span class="product-tag">Agriculture</span></div><div class="product-body"><h3>Fresh Matooke</h3><p>Locally grown green bananas harvested fresh from cooperative farms.</p><span class="product-price">UGX 15,000 / bunch</span> <span class="badge badge-available">Available</span></div></div>
+
+                <div class="product-card" data-category="agriculture"><div class="product-thumb" style="background:linear-gradient(135deg,#5c3317,#8b6914)"><i class="fa-solid fa-mug-hot"></i><span class="product-tag">Agriculture</span></div><div class="product-body"><h3>Organic Coffee Beans</h3><p>Sun-dried Robusta coffee beans grown without chemicals.</p><span class="product-price">UGX 8,000 / kg</span> <span class="badge badge-available">Available</span></div></div>
+
+                <div class="product-card" data-category="agriculture"><div class="product-thumb" style="background:linear-gradient(135deg,#2d5016,#5a8a32)"><i class="fa-solid fa-pepper-hot"></i><span class="product-tag">Agriculture</span></div><div class="product-body"><h3>Fresh Vegetables</h3><p>Mixed green vegetables including sukuma wiki, nakati, and dodo.</p><span class="product-price">UGX 2,000 / bundle</span> <span class="badge badge-seasonal">Seasonal</span></div></div>
+
+                <div class="product-card" data-category="agriculture"><div class="product-thumb" style="background:linear-gradient(135deg,#8b7355,#c4a57b)"><i class="fa-solid fa-bowl-rice"></i><span class="product-tag">Agriculture</span></div><div class="product-body"><h3>Ground Nuts</h3><p>Freshly harvested and sorted groundnuts from our gardens.</p><span class="product-price">UGX 5,000 / kg</span> <span class="badge badge-available">Available</span></div></div>
+
+                <div class="product-card" data-category="agriculture"><div class="product-thumb" style="background:linear-gradient(135deg,#8b6914,#daa520)"><i class="fa-solid fa-wheat-awn"></i><span class="product-tag">Agriculture</span></div><div class="product-body"><h3>Dried Beans</h3><p>Locally grown mixed beans, sun-dried and ready for cooking.</p><span class="product-price">UGX 4,000 / kg</span> <span class="badge badge-available">Available</span></div></div>
+
+                <div class="product-card" data-category="agriculture"><div class="product-thumb" style="background:linear-gradient(135deg,#e8a317,#f5c542)"><i class="fa-solid fa-lemon"></i><span class="product-tag">Agriculture</span></div><div class="product-body"><h3>Fresh Passion Fruits</h3><p>Sweet, ripe passion fruits picked from our cooperative gardens.</p><span class="product-price">UGX 3,000 / kg</span> <span class="badge badge-seasonal">Seasonal</span></div></div>
+
+                <div class="product-card" data-category="agriculture"><div class="product-thumb" style="background:linear-gradient(135deg,#654321,#8b6914)"><i class="fa-solid fa-jar"></i><span class="product-tag">Agriculture</span></div><div class="product-body"><h3>Raw Honey</h3><p>Pure unprocessed honey from local bee hives in Mukono.</p><span class="product-price">UGX 20,000 / litre</span> <span class="badge badge-available">Available</span></div></div>
+
+                <div class="product-card" data-category="agriculture"><div class="product-thumb" style="background:linear-gradient(135deg,#6b3a2a,#a0522d)"><i class="fa-solid fa-carrot"></i><span class="product-tag">Agriculture</span></div><div class="product-body"><h3>Sweet Potatoes</h3><p>Orange-fleshed sweet potatoes, rich in Vitamin A.</p><span class="product-price">UGX 3,000 / kg</span> <span class="badge badge-available">Available</span></div></div>
+
+                <div class="product-card" data-category="agriculture"><div class="product-thumb" style="background:linear-gradient(135deg,#556b2f,#8fbc8f)"><i class="fa-solid fa-leaf"></i><span class="product-tag">Agriculture</span></div><div class="product-body"><h3>Cassava Flour</h3><p>Sun-dried and milled cassava flour for local dishes.</p><span class="product-price">UGX 3,500 / kg</span> <span class="badge badge-available">Available</span></div></div>
+
+                <div class="product-card" data-category="agriculture"><div class="product-thumb" style="background:linear-gradient(135deg,#228b22,#32cd32)"><i class="fa-solid fa-apple-whole"></i><span class="product-tag">Agriculture</span></div><div class="product-body"><h3>Avocados</h3><p>Creamy, fresh avocados from our Mukono orchards.</p><span class="product-price">UGX 1,500 each</span> <span class="badge badge-seasonal">Seasonal</span></div></div>
+
+                <div class="product-card" data-category="agriculture"><div class="product-thumb" style="background:linear-gradient(135deg,#daa520,#ffd700)"><i class="fa-solid fa-wheat-awn"></i><span class="product-tag">Agriculture</span></div><div class="product-body"><h3>Maize (Corn)</h3><p>Dried whole maize grain for posho and animal feed.</p><span class="product-price">UGX 2,500 / kg</span> <span class="badge badge-seasonal">Seasonal</span></div></div>
+
+                <div class="product-card" data-category="agriculture"><div class="product-thumb" style="background:linear-gradient(135deg,#4a5d23,#6b8e23)"><i class="fa-solid fa-seedling"></i><span class="product-tag">Agriculture</span></div><div class="product-body"><h3>Sim Sim (Sesame)</h3><p>Locally grown sesame seeds for paste and cooking oil.</p><span class="product-price">UGX 7,000 / kg</span> <span class="badge badge-available">Available</span></div></div>
+
+                <div class="product-card" data-category="agriculture"><div class="product-thumb" style="background:linear-gradient(135deg,#3a5f0b,#6b8e23)"><i class="fa-solid fa-mortar-pestle"></i><span class="product-tag">Agriculture</span></div><div class="product-body"><h3>Dried Mushrooms</h3><p>Locally harvested and sun-dried oyster mushrooms.</p><span class="product-price">UGX 10,000 / pack</span> <span class="badge badge-seasonal">Seasonal</span></div></div>
+
+                <!-- Handcraft Products (10) -->
+                <div class="product-card" data-category="handcraft"><div class="product-thumb" style="background:linear-gradient(135deg,#b8860b,#daa520)"><i class="fa-solid fa-basket-shopping"></i><span class="product-tag">Handcraft</span></div><div class="product-body"><h3>Woven Baskets</h3><p>Beautiful handwoven baskets from natural materials.</p><span class="product-price">UGX 25,000 - 60,000</span> <span class="badge badge-available">Available</span></div></div>
+
+                <div class="product-card" data-category="handcraft"><div class="product-thumb" style="background:linear-gradient(135deg,#8b4513,#cd853f)"><i class="fa-solid fa-rug"></i><span class="product-tag">Handcraft</span></div><div class="product-body"><h3>Handwoven Mats</h3><p>Durable floor mats crafted from dried banana fibres.</p><span class="product-price">UGX 35,000 - 80,000</span> <span class="badge badge-available">Available</span></div></div>
+
+                <div class="product-card" data-category="handcraft"><div class="product-thumb" style="background:linear-gradient(135deg,#c71585,#da70d6)"><i class="fa-solid fa-gem"></i><span class="product-tag">Handcraft</span></div><div class="product-body"><h3>Beaded Jewellery</h3><p>Colourful handmade necklaces, bracelets, and earrings.</p><span class="product-price">UGX 10,000 - 30,000</span> <span class="badge badge-available">Available</span></div></div>
+
+                <div class="product-card" data-category="handcraft"><div class="product-thumb" style="background:linear-gradient(135deg,#483d8b,#7b68ee)"><i class="fa-solid fa-shirt"></i><span class="product-tag">Handcraft</span></div><div class="product-body"><h3>Bark Cloth Products</h3><p>Traditional Ugandan bark cloth bags and table runners.</p><span class="product-price">UGX 20,000 - 50,000</span> <span class="badge badge-available">Available</span></div></div>
+
+                <div class="product-card" data-category="handcraft"><div class="product-thumb" style="background:linear-gradient(135deg,#2f4f4f,#5f9ea0)"><i class="fa-solid fa-soap"></i><span class="product-tag">Handcraft</span></div><div class="product-body"><h3>Handmade Soap</h3><p>Natural soap made from shea butter and local herbs.</p><span class="product-price">UGX 5,000 / bar</span> <span class="badge badge-available">Available</span></div></div>
+
+                <div class="product-card" data-category="handcraft"><div class="product-thumb" style="background:linear-gradient(135deg,#8b0000,#cd5c5c)"><i class="fa-solid fa-bag-shopping"></i><span class="product-tag">Handcraft</span></div><div class="product-body"><h3>Raffia Handbags</h3><p>Stylish handbags woven from dyed raffia palm fibre.</p><span class="product-price">UGX 30,000 - 55,000</span> <span class="badge badge-available">Available</span></div></div>
+
+                <div class="product-card" data-category="handcraft"><div class="product-thumb" style="background:linear-gradient(135deg,#654321,#a0522d)"><i class="fa-solid fa-couch"></i><span class="product-tag">Handcraft</span></div><div class="product-body"><h3>Banana Fibre Coasters</h3><p>Set of 6 eco-friendly coasters from banana plant stems.</p><span class="product-price">UGX 12,000 / set</span> <span class="badge badge-available">Available</span></div></div>
+
+                <div class="product-card" data-category="handcraft"><div class="product-thumb" style="background:linear-gradient(135deg,#556b2f,#6b8e23)"><i class="fa-solid fa-bottle-droplet"></i><span class="product-tag">Handcraft</span></div><div class="product-body"><h3>Herbal Body Oil</h3><p>Infused body oil with local herbs for moisturising skin.</p><span class="product-price">UGX 15,000 / bottle</span> <span class="badge badge-available">Available</span></div></div>
+
+                <div class="product-card" data-category="handcraft"><div class="product-thumb" style="background:linear-gradient(135deg,#4682b4,#87ceeb)"><i class="fa-solid fa-hat-cowboy"></i><span class="product-tag">Handcraft</span></div><div class="product-body"><h3>Woven Sun Hats</h3><p>Lightweight handwoven hats for sun protection.</p><span class="product-price">UGX 18,000 - 25,000</span> <span class="badge badge-available">Available</span></div></div>
+
+                <div class="product-card" data-category="handcraft"><div class="product-thumb" style="background:linear-gradient(135deg,#800080,#ba55d3)"><i class="fa-solid fa-mitten"></i><span class="product-tag">Handcraft</span></div><div class="product-body"><h3>Crocheted Table Cloths</h3><p>Delicate handmade table cloths in traditional patterns.</p><span class="product-price">UGX 40,000 - 70,000</span> <span class="badge badge-available">Available</span></div></div>
+            </div>
+
+            <div class="section-cta">
+                <p style="color:var(--neutral-500);margin-bottom:1rem">To order any product, contact Chairperson Nalwoga Judith directly.</p>
+                <a href="contact.html" class="btn btn-primary"><i class="fa-solid fa-phone"></i> Order Now - Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-band">
+        <div class="container">
+            <h2>Have Questions About Our Products?</h2>
+            <p>Check our FAQs or contact Nalwoga Judith directly for orders and enquiries.</p>
+            <div class="btn-group"><a href="faqs.html" class="btn btn-outline">Read FAQs</a><a href="contact.html" class="btn btn-secondary">Contact Us</a></div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand"><a href="index.html" class="logo"><i class="fa-solid fa-leaf"></i> Kyankima Women</a><p>A registered community-based women's cooperative in Mukono District, Uganda.</p></div>
+            <div><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="products.html">Products</a></li><li><a href="health.html">Health Tips</a></li></ul></div>
+            <div><h4>Support</h4><ul><li><a href="faqs.html">FAQs</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+            <div class="footer-contact"><h4>Contact</h4><p><i class="fa-solid fa-phone"></i> <a href="tel:+256700000000">+256 700 000 000</a></p><p><i class="fa-solid fa-envelope"></i> <a href="mailto:info@kyankimawomen.org">info@kyankimawomen.org</a></p><p><i class="fa-solid fa-location-dot"></i> Mukono District, Central Uganda</p></div>
+        </div>
+        <div class="footer-bottom"><div class="container"><p>&copy; 2026 Kyankima Women's Cooperative. All rights reserved.</p></div></div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
